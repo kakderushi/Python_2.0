@@ -1,0 +1,7 @@
+
+function in string helps 
+1) chr: chr() function in python converts an integer (representing a unicode code point) into it's
+corresponding character. 
+
+2) ord() : it is converts a character into it's unicode code point
+ 
